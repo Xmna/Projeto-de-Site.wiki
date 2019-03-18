@@ -1,0 +1,2 @@
+# Apresentação do Sistema
+O sistema se trata de um fórum gastronômico, entretanto, seu diferencial é que somente receitas veganas e vegetarianas estarão no site. A ideia inicial é que além dos usuários poderem postar suas próprias receitas, o site terá suas próprias receitas. Os usuários entraram na página com o seu login e poderam postar suas receitas com ou fotos, eles também poderão editar,atualizar e deletar suas receitas. O usuário tem a livre escolha de se cadastrar ou não no site.
