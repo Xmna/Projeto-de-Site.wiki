@@ -1,0 +1,2 @@
+# Descrição do Sistema
+O sistema se trata de um site semelhante a um fórum, entretanto o seu tema é gastronomia vegana e vegetariana. O nome do site é Caçarola  Verde. A expectativa do site é que seja um site com tons de branco cru além da paleta de cores verdes e alguns tons pastéis de amarelo. Suas funcionalidades são semelhantes ao site tudogostoso.com, onde os usuários terão uma conta e postaram usas receitas vegetarianas e veganas e poderão interagir com os demais. A tendência é que o sistema seja o mais legível possível para a compreensão dos usuários com fácil acesso.
